@@ -1,0 +1,2 @@
+
+Earlier, DevOps was involved in software development, release, and deployment. However, now, it requires project managers, product owners, and all 7 phases of the software development lifecycle. Consequently, the [Devops Services Company](https://www.thetechbizz.com/the-7cs-of-lifecycle-of-every-devops-services-company/) is becoming an integral part of the organization for smooth software development, proper functioning of different operations, high quality of deployment, and successful project delivery.
